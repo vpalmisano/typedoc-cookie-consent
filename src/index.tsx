@@ -5,7 +5,7 @@ const CONFIG_DEFAULT: CookieConsentConfig = {
   guiOptions: {
     consentModal: {
       layout: "box",
-      position: "top center",
+      position: "bottom left",
       equalWeightButtons: true,
       flipButtons: false,
     },
